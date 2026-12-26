@@ -34,6 +34,26 @@ article {
   article:target h3 {
     background: #d4e6f9; }
 
+.uk-trims {
+  width: 100%;
+  border-collapse: collapse; }
+
+.uk-trims th,
+.uk-trims td {
+  padding: 0.75em clamp(0.25rem, 1.5vw, 0.75rem);
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #d4e1ec;
+  overflow-wrap: break-word; }
+
+.uk-trims thead th {
+  background: #edf5fc;
+  color: #174f80; }
+
+.uk-trims tbody th {
+  width: 35%;
+  color: #174f80; }
+
 h1 {
   line-height: 1.2;
   font-size: 26px; }
